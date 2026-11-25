@@ -25,12 +25,13 @@ Updated automatically after each task.
 
 ## Phase 2 — Backend features (seance-app spec)
 
-- [ ] PostgresBlobStore
-- [ ] SSRF guard (minimal, no IP pinning)
-- [ ] Diff engine (core/diff.py)
-- [ ] WaybackArchiveAdapter
-- [ ] Certificate (core/certificate.py)
-- [ ] FastAPI app
+- [x] PostgresBlobStore (adapters/postgres_blob_store.py + migration 0002)
+- [x] SSRF guard (in http_adapter.py — injectable resolver/policy)
+- [x] Diff engine (core/diff.py)
+- [x] WaybackArchiveAdapter (adapters/wayback_adapter.py)
+- [x] Certificate (core/certificate.py)
+- [x] FastAPI app (api/main.py + schemas.py)
+- [x] Append-only triggers migration (0003)
 
 ## Phase 3 — Frontend
 
@@ -45,7 +46,7 @@ Updated automatically after each task.
 
 ## Current work
 
-Phase 1 complete (75 tests passing). Moving to Phase 2 (seance-app spec + backend features).
+Phase 2 complete (83 tests passing). Moving to Phase 3 (Next.js frontend).
 
 ## Failures / blocked
 

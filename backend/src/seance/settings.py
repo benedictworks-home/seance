@@ -80,6 +80,24 @@ class Settings(BaseSettings):
     importlib.resources."""
 
     # ------------------------------------------------------------------ #
+    # Blob store backend
+    # ------------------------------------------------------------------ #
+    blob_store_backend: str = "file"
+    """Blob store implementation: 'file' (FileBlobStore) or 'postgres' (PostgresBlobStore)."""
+
+    # ------------------------------------------------------------------ #
+    # API / CORS
+    # ------------------------------------------------------------------ #
+    cors_origins: str = "*"
+    """Comma-separated allowed CORS origins. Use '*' to allow all."""
+
+    # ------------------------------------------------------------------ #
+    # Wayback fallback
+    # ------------------------------------------------------------------ #
+    wayback_fallback: bool = True
+    """When True, failed live fetches fall back to WaybackArchiveAdapter."""
+
+    # ------------------------------------------------------------------ #
     # Validators
     # ------------------------------------------------------------------ #
     @field_validator("contact_url")

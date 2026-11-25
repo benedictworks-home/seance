@@ -47,6 +47,9 @@ class RawCapture:
     # Error info
     error_reason: str | None   # "timeout", "network_error", "robots_forbidden", etc.
 
+    # Archive info (populated by WaybackArchiveAdapter)
+    archived_at: datetime | None = None
+
 
 @dataclass(frozen=True)
 class NormalizerResult:
