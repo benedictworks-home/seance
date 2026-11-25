@@ -1,0 +1,31 @@
+version: "1.0"
+patterns:
+  # Advertisement elements
+  - field: id
+    pattern: "^(ad|ads|advertisement|advert|ad-container|ad-wrapper|ad-banner|ad-block|ad-slot|ad-unit)$"
+  - field: class
+    pattern: "(^|\\s)(ad|ads|advertisement|advert|ad-container|ad-wrapper|ad-banner|ad-block|ad-slot|ad-unit)(\\s|$)"
+
+  # Google Analytics / Tag Manager
+  - field: id
+    pattern: "^(google-analytics|ga-container|gtm|google-tag-manager)$"
+  - field: class
+    pattern: "(^|\\s)(google-analytics|ga-container|gtm|google-tag-manager)(\\s|$)"
+
+  # Generic tracking / analytics
+  - field: id
+    pattern: "^(tracking|tracker|analytics|pixel|beacon)$"
+  - field: class
+    pattern: "(^|\\s)(tracking|tracker|analytics|pixel|beacon)(\\s|$)"
+
+  # Banners and popups
+  - field: id
+    pattern: "^(banner|cookie-banner|cookie-notice|gdpr-banner|consent-banner|newsletter-popup|modal-overlay)$"
+  - field: class
+    pattern: "(^|\\s)(banner|cookie-banner|cookie-notice|gdpr-banner|consent-banner|newsletter-popup|modal-overlay)(\\s|$)"
+
+  # Social share widgets
+  - field: id
+    pattern: "^(social-share|share-buttons|tweet-button|fb-like)$"
+  - field: class
+    pattern: "(^|\\s)(social-share|share-buttons|tweet-button|fb-like)(\\s|$)"
