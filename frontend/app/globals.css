@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0d0d0f;
+  --surface: #161618;
+  --surface2: #1e1e22;
+  --border: #2a2a30;
+  --accent: #c084fc;
+  --accent-dim: #7c3aed;
+  --text: #e2e2e8;
+  --text-muted: #6b6b78;
+  --ok: #4ade80;
+  --error: #f87171;
+  --warn: #fbbf24;
+  --ghost: #818cf8;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Monaco,
+    Consolas, monospace;
+}
+
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; color: black; }
+  .print-card {
+    border: 1px solid #ccc;
+    padding: 2rem;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+}
